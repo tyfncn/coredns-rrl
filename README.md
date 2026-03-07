@@ -119,7 +119,7 @@ If monitoring is enabled (via the *prometheus* plugin) then the following metric
 
 *RRL* is an *external* plugin, which means it is not included in CoreDNS releases.  To use *rrl*, you'll need to build a CoreDNS image with *rrl* included (near the top of the plugin list). In a nutshell you'll need to:
 * Clone https://github.com/coredns/coredns
-* Add this plugin to [plugin.cfg](https://github.com/coredns/coredns/blob/master/plugin.cfg) per instructions therein.
+* Add this plugin to [plugin.cfg](https://github.com/coredns/coredns/blob/master/plugin.cfg) per instructions therein. (as `rrl:github.com/coredns/rrl/plugins/rrl`)
 * `make -f Makefile.release DOCKER=your-docker-repo release`
 * `make -f Makefile.release DOCKER=your-docker-repo docker`
 * `make -f Makefile.release DOCKER=your-docker-repo docker-push`
